@@ -18,7 +18,6 @@ In onderstaande afbeelding zie je 18 verschillende layouts die je met CSS kunt m
 
 <img width="2464" alt="9 basic en 9 advanced layouts" src="https://github.com/user-attachments/assets/8e9982cb-0281-4a95-af53-e11477b9eb17" />
 
-
 Waarom zou je dit doen? Omdat je oefent met veel verschillende layouts en verschillende Layout Modes. Na het succesvol implementeren van alle bovenstaande layouts heb je altijd een soort *spiekbriefje* om naar terug te kijken als je een layout maakt.
 
 > *“Wax on right hand. Wax off left hand. Wax on, wax off. Breathe in through nose, out through mouth. Wax on, wax off. Don't forget to breathe. Very important.”* - Mr. Miyagi
@@ -26,12 +25,12 @@ Waarom zou je dit doen? Omdat je oefent met veel verschillende layouts en versch
 
 Omdat deze deeltaak bestaat uit 18 kleine opdrachten, doorloop je telkens de _development lifecycle_. Misschien had je al vaker het idee dat je dit telkens in het klein doet bij elke grotere opdracht, als je een probleem oplost.
 
-In eerste instantie ga je alle 9 basic layouts uitwerken. De volgorde mag je zelf bepalen. Daarna kun je doorgaan met de advanced layouts, als je nog zin hebt in een uitdaging. Voor elke layout die je uit gaat werken, gelden onderstaande stappen, die je dus meerdere keren doorloopt.
+In eerste instantie ga je alle 9 basic layouts uitwerken. Daarna kun je doorgaan met de advanced layouts, als je nog zin hebt in een uitdaging. Voor elke layout die je uit gaat werken, gelden onderstaande stappen, die je dus meerdere keren doorloopt.
 
 
 ### Analyseren
 
-Je kiest eerst een layout die je gaat maken. De volgorde mag je dus zelf bepalen. Je gaat kort onderzoeken welke _Layout Mode_ hiervoor geschikt is. Hieronder staat een lijst met hints die je zou kunnen gebruiken.
+Bekijk eerst de layout die je gaat maken. Je gaat kort onderzoeken welke _Layout Mode_ hiervoor geschikt is. Hieronder staat een lijst met hints die je zou kunnen gebruiken.
 
 #### Aanpak
 
