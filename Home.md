@@ -16,7 +16,8 @@ Nadat je gestructureerde HTML hebt gemaakt, kun je elk onderdeel van een pagina 
 
 In onderstaande afbeelding zie je 18 verschillende layouts die je met CSS kunt maken. Negen daarvan zijn basic layouts welke je met Normal Flow, Grid Layout, Flexible Box Layout, Float Layout en Positioned Layout kunt maken. Naast deze basic layouts zijn er ook negen advanced layouts waarvoor je iets meer trucage uit je mouw moet schudden.
 
-![9 basic en 9 advanced layouts](../assets/layouts.png)
+<img width="2464" alt="9 basic en 9 advanced layouts" src="https://github.com/user-attachments/assets/8e9982cb-0281-4a95-af53-e11477b9eb17" />
+
 
 Waarom zou je dit doen? Omdat je oefent met veel verschillende layouts en verschillende Layout Modes. Na het succesvol implementeren van alle bovenstaande layouts heb je altijd een soort *spiekbriefje* om naar terug te kijken als je een layout maakt.
 
@@ -89,7 +90,9 @@ Je gaat eerst een snelle breakdown schets maken, welke je gebruikt om de layout 
 4. Voeg je schets toe als reactie op het issue dat je net hebt aangemaakt.
 5. Ga door naar de stappen bij “Bouwen”.
 
-<img alt="Breakdown schets van twee grid layouts" src="breakdown-1.jpg" width="400"> <img alt="Breakdown schets van een flexbox in een grid layout" src="breakdown-2.jpg" width="331">
+<img width="400" alt="Breakdown schets van twee grid layouts" src="https://github.com/user-attachments/assets/d85292fa-2f0c-4d42-9323-ada541127feb"> 
+<img width="331" alt="Breakdown schets van een flexbox in een grid layout" src="https://github.com/user-attachments/assets/312a8476-54dd-46fd-86b8-3847f74b7a0e" />
+
 
 ### Bouwen
 
