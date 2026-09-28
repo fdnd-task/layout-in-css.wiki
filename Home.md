@@ -11,6 +11,10 @@ CSS heeft een aantal verschillende manieren waarop je HTML kunt voorzien van een
 
 Nadat je gestructureerde HTML hebt gemaakt, kun je elk onderdeel van een pagina of component van layout voorzien. En gecombineerd met media queries kun je _Responsive Layouts_ maken.
 
+Waarom zou je dit doen? Omdat je oefent met veel verschillende layouts en verschillende Layout Modes. Na het succesvol implementeren van alle bovenstaande layouts heb je altijd een soort *spiekbriefje* om naar terug te kijken als je een layout maakt.
+
+> *“Wax on right hand. Wax off left hand. Wax on, wax off. Breathe in through nose, out through mouth. Wax on, wax off. Don't forget to breathe. Very important.”* - Mr. Miyagi
+
 
 ## Werkwijze
 
@@ -18,17 +22,15 @@ In onderstaande afbeelding zie je 18 verschillende layouts die je met CSS kunt m
 
 <img width="2464" alt="9 basic en 9 advanced layouts" src="https://github.com/user-attachments/assets/8e9982cb-0281-4a95-af53-e11477b9eb17" />
 
-Waarom zou je dit doen? Omdat je oefent met veel verschillende layouts en verschillende Layout Modes. Na het succesvol implementeren van alle bovenstaande layouts heb je altijd een soort *spiekbriefje* om naar terug te kijken als je een layout maakt.
-
-> *“Wax on right hand. Wax off left hand. Wax on, wax off. Breathe in through nose, out through mouth. Wax on, wax off. Don't forget to breathe. Very important.”* - Mr. Miyagi
-
-
 In eerste instantie ga je alle 9 basic layouts uitwerken. Daarna kun je doorgaan met de advanced layouts. Voor deze oefening staat de <a href="https://fdnd-task.github.io/layout-in-css/">HTML</a> al klaar, jij gaat zelf de CSS bedenken en coderen. 
+
+Schrijf voordat je begint je GitHub handle op het whiteboard met daarachter de nummers 1, 2, 3 ,4 ,5 ,6 , 7, 8 ,9. Als je een oefening af hebt mag je een nummer afstrepen en kan een mentor feedback geven. Fork en clone eerst deze deeltaak eerst naar je eigen account. 
+
 
 Omdat deze deeltaak bestaat uit 18 kleine opdrachten, doorloop je telkens de _development lifecycle_. Misschien had je al vaker het idee dat je dit telkens in het klein doet bij elke grotere opdracht, als je een probleem oplost.
 
+
 ### Analyseren
-Fork en clone eerst deze deeltaak eerst naar je eigen account. 
 
 Bekijk de layout die je gaat maken. In de analysefase ga je eerst onderzoeken welke _Layout Mode_ hiervoor geschikt is. Hieronder staat een lijst met hints die je zou kunnen gebruiken.
 
