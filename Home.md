@@ -24,8 +24,7 @@ In onderstaande afbeelding zie je 18 verschillende layouts die je met CSS kunt m
 
 In eerste instantie ga je alle 9 basic layouts uitwerken. Daarna kun je doorgaan met de advanced layouts. Voor deze oefening staat de <a href="https://fdnd-task.github.io/layout-in-css/">HTML</a> al klaar, jij gaat zelf de CSS bedenken en coderen. 
 
-Schrijf voordat je begint je GitHub handle op het whiteboard met daarachter de nummers 1, 2, 3 ,4 ,5 ,6 , 7, 8 ,9. Als je een oefening af hebt mag je een nummer afstrepen en kan een mentor feedback geven. Fork en clone eerst deze deeltaak eerst naar je eigen account. 
-
+Schrijf voordat je begint je GitHub handle op het whiteboard met daarachter de nummers 1, 2, 3 ,4 ,5 ,6 , 7, 8 ,9. Als je een oefening af hebt mag je een nummer afstrepen en kan een mentor feedback geven. 
 
 Omdat deze deeltaak bestaat uit 18 kleine opdrachten, doorloop je telkens de _development lifecycle_. Misschien had je al vaker het idee dat je dit telkens in het klein doet bij elke grotere opdracht, als je een probleem oplost.
 
@@ -36,9 +35,10 @@ Bekijk de layout die je gaat maken. In de analysefase ga je eerst onderzoeken we
 
 #### Aanpak
 
-1. Maak een nieuw issue aan op jouw geforkte repo, met daarin de naam en het nummer van de layout die je gaat maken.
-2. Schrijf alvast wat hints over de Layout Mode die je gaat gebruiken, en links naar bronnen die je nodig gaat hebben in de beschrijving van je issue.
-3. Ga door naar de stappen bij “Ontwerpen” hieronder.
+1. Fork en clone deze repo eerst naar je eigen account. 
+2. Maak een nieuw issue aan op jouw geforkte repo, met daarin de naam en het nummer van de layout die je gaat maken.
+3. Schrijf alvast wat hints over de Layout Mode die je gaat gebruiken, en links naar bronnen die je nodig gaat hebben in de beschrijving van je issue.
+4. Ga door naar de stappen bij “Ontwerpen” hieronder.
 
 #### Hints
 
